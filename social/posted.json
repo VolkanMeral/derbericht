@@ -3715,6 +3715,17 @@
    "time": "2026-11-29T19:35:09+00:00",
    "facebook": "417030248736562_1821581099973395",
    "instagram": "18168306157491909"
+  },
+  {
+   "id": "e46b51e0ce6afedc",
+   "ids": [
+    "e46b51e0ce6afedc"
+   ],
+   "kind": "story",
+   "title": "Weltmeister und Teamplayer: Formel-1-Star Antonelli gewinnt in Katar",
+   "time": "2026-11-29T20:35:29+00:00",
+   "facebook": "417030248736562_1821630979968407",
+   "instagram": "18192750727412722"
   }
  ],
  "slots": {
@@ -3776,7 +3787,8 @@
    "11:00",
    "17:30",
    "19:00",
-   "20:30"
+   "20:30",
+   "21:30"
   ]
  }
 }
