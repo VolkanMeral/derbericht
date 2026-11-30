@@ -3765,6 +3765,17 @@
    "time": "2026-11-30T16:35:42+00:00",
    "facebook": "417030248736562_1822642766533895",
    "instagram": "18109520471342786"
+  },
+  {
+   "id": "1a65e7d422886510",
+   "ids": [
+    "1a65e7d422886510"
+   ],
+   "kind": "story",
+   "title": "Koalition einigt sich auf EEG-Reform – Einspeisevergütung für kleinere Anlagen wird nicht abgeschafft",
+   "time": "2026-11-30T19:07:30+00:00",
+   "facebook": "417030248736562_1822787686519403",
+   "instagram": "18342667789285698"
   }
  ],
  "slots": {
@@ -3824,7 +3835,8 @@
   "2026-11-30": [
    "07:30",
    "12:30",
-   "17:30"
+   "17:30",
+   "19:00"
   ]
  }
 }
