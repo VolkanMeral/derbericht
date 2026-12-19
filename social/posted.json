@@ -3912,6 +3912,17 @@
    "time": "2026-12-19T15:22:57+00:00",
    "facebook": "417030248736562_1847561117375393",
    "instagram_fehler": "Graph API Fehler 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Medya yayınlanmaya hazır değil. Lütfen biraz bekle\",\"error_user_title\":\"Yayınlanamıyor\",\"fbtrace_id\":\"Au9rPHXm5FX8cuejsJ_DUrL\"}}"
+  },
+  {
+   "id": "95f94bc5fe094222",
+   "ids": [
+    "95f94bc5fe094222"
+   ],
+   "kind": "story",
+   "title": "Fahrt bis Hauptbahnhof: Autofahrer bleibt in Stadtbahntunnel stecken",
+   "time": "2026-12-19T19:14:15+00:00",
+   "facebook": "417030248736562_1847790547352450",
+   "instagram": "18423118573083885"
   }
  ],
  "slots": {
@@ -3935,7 +3946,8 @@
    "11:00"
   ],
   "2026-12-19": [
-   "16:00"
+   "16:00",
+   "19:00"
   ]
  }
 }
