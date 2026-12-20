@@ -1,0 +1,26 @@
+# Manual: reach report (site visitors from D1 + Facebook/Instagram post figures) -> branch stats-report
+name: Reichweite
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 scripts/stats.py
+      - run: |
+          mkdir r && mv stats.json r/ && cd r
+          git init -q -b stats-report && git config user.name derbericht-bot && git config user.email office@derbericht.com
+          git add -A && git commit -qm "Reichweite $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" stats-report
