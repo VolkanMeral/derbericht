@@ -39,4 +39,20 @@ jobs:
           print(f"::notice::{n} Fehlermeldungen")
           PY
           head -c 600 tail.err | tr '\n' ' ' | sed 's/^/::notice::tail: /'; echo
+      - name: D1 – teuerste Abfragen (24 h)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          npx wrangler d1 insights derbericht --sort-by reads --limit 15 --timePeriod 1d --json > ins.json 2> ins.err || true
+          python3 - <<'PY'
+          import json
+          try:
+              rows = json.load(open("ins.json"))
+          except Exception as e:
+              print("::error::insights:", e, open("ins.err").read()[:500].replace("\n", " "))
+              rows = []
+          for r in rows:
+              q = " ".join(str(r.get("query", "")).split())[:300]
+              print(f"::notice::reads={r.get('totalRowsRead')} n={r.get('numberOfTimesRun')} avg={r.get('avgRowsRead')} | {q}")
+          PY
       - run: python3 scripts/diag.py
