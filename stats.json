@@ -1,0 +1,1924 @@
+{
+ "visits_daily": [
+  {
+   "day": "2026-10-19",
+   "visitors": 39,
+   "views": 51
+  },
+  {
+   "day": "2026-10-20",
+   "visitors": 144,
+   "views": 181
+  },
+  {
+   "day": "2026-10-21",
+   "visitors": 109,
+   "views": 145
+  },
+  {
+   "day": "2026-10-22",
+   "visitors": 124,
+   "views": 176
+  },
+  {
+   "day": "2026-10-23",
+   "visitors": 229,
+   "views": 317
+  },
+  {
+   "day": "2026-10-24",
+   "visitors": 172,
+   "views": 225
+  },
+  {
+   "day": "2026-10-25",
+   "visitors": 314,
+   "views": 325
+  },
+  {
+   "day": "2026-10-26",
+   "visitors": 303,
+   "views": 464
+  },
+  {
+   "day": "2026-10-27",
+   "visitors": 525,
+   "views": 594
+  },
+  {
+   "day": "2026-10-28",
+   "visitors": 262,
+   "views": 292
+  },
+  {
+   "day": "2026-10-29",
+   "visitors": 185,
+   "views": 210
+  },
+  {
+   "day": "2026-10-30",
+   "visitors": 207,
+   "views": 300
+  },
+  {
+   "day": "2026-10-31",
+   "visitors": 235,
+   "views": 337
+  },
+  {
+   "day": "2026-11-01",
+   "visitors": 174,
+   "views": 206
+  },
+  {
+   "day": "2026-11-02",
+   "visitors": 227,
+   "views": 539
+  },
+  {
+   "day": "2026-11-03",
+   "visitors": 190,
+   "views": 325
+  },
+  {
+   "day": "2026-11-04",
+   "visitors": 138,
+   "views": 182
+  },
+  {
+   "day": "2026-11-05",
+   "visitors": 117,
+   "views": 145
+  },
+  {
+   "day": "2026-11-06",
+   "visitors": 137,
+   "views": 163
+  },
+  {
+   "day": "2026-11-07",
+   "visitors": 417,
+   "views": 459
+  },
+  {
+   "day": "2026-11-08",
+   "visitors": 239,
+   "views": 684
+  },
+  {
+   "day": "2026-11-09",
+   "visitors": 120,
+   "views": 207
+  },
+  {
+   "day": "2026-11-10",
+   "visitors": 117,
+   "views": 140
+  },
+  {
+   "day": "2026-11-11",
+   "visitors": 111,
+   "views": 147
+  },
+  {
+   "day": "2026-11-12",
+   "visitors": 220,
+   "views": 234
+  },
+  {
+   "day": "2026-11-13",
+   "visitors": 232,
+   "views": 249
+  },
+  {
+   "day": "2026-11-14",
+   "visitors": 118,
+   "views": 197
+  },
+  {
+   "day": "2026-11-15",
+   "visitors": 117,
+   "views": 181
+  },
+  {
+   "day": "2026-11-16",
+   "visitors": 245,
+   "views": 296
+  },
+  {
+   "day": "2026-11-17",
+   "visitors": 106,
+   "views": 466
+  },
+  {
+   "day": "2026-11-18",
+   "visitors": 104,
+   "views": 210
+  },
+  {
+   "day": "2026-11-19",
+   "visitors": 102,
+   "views": 224
+  },
+  {
+   "day": "2026-11-20",
+   "visitors": 121,
+   "views": 162
+  },
+  {
+   "day": "2026-11-21",
+   "visitors": 112,
+   "views": 142
+  },
+  {
+   "day": "2026-11-22",
+   "visitors": 99,
+   "views": 112
+  },
+  {
+   "day": "2026-11-23",
+   "visitors": 109,
+   "views": 179
+  },
+  {
+   "day": "2026-11-24",
+   "visitors": 90,
+   "views": 100
+  },
+  {
+   "day": "2026-11-25",
+   "visitors": 81,
+   "views": 101
+  },
+  {
+   "day": "2026-11-26",
+   "visitors": 102,
+   "views": 160
+  },
+  {
+   "day": "2026-11-27",
+   "visitors": 101,
+   "views": 173
+  },
+  {
+   "day": "2026-11-28",
+   "visitors": 321,
+   "views": 357
+  },
+  {
+   "day": "2026-11-29",
+   "visitors": 149,
+   "views": 203
+  },
+  {
+   "day": "2026-11-30",
+   "visitors": 87,
+   "views": 93
+  },
+  {
+   "day": "2026-12-01",
+   "visitors": 80,
+   "views": 91
+  },
+  {
+   "day": "2026-12-02",
+   "visitors": 97,
+   "views": 130
+  },
+  {
+   "day": "2026-12-03",
+   "visitors": 88,
+   "views": 94
+  },
+  {
+   "day": "2026-12-04",
+   "visitors": 93,
+   "views": 165
+  },
+  {
+   "day": "2026-12-05",
+   "visitors": 92,
+   "views": 108
+  },
+  {
+   "day": "2026-12-06",
+   "visitors": 77,
+   "views": 83
+  },
+  {
+   "day": "2026-12-07",
+   "visitors": 67,
+   "views": 72
+  },
+  {
+   "day": "2026-12-08",
+   "visitors": 68,
+   "views": 85
+  },
+  {
+   "day": "2026-12-09",
+   "visitors": 74,
+   "views": 123
+  },
+  {
+   "day": "2026-12-10",
+   "visitors": 74,
+   "views": 81
+  },
+  {
+   "day": "2026-12-11",
+   "visitors": 93,
+   "views": 127
+  },
+  {
+   "day": "2026-12-12",
+   "visitors": 85,
+   "views": 110
+  },
+  {
+   "day": "2026-12-13",
+   "visitors": 61,
+   "views": 106
+  },
+  {
+   "day": "2026-12-14",
+   "visitors": 100,
+   "views": 123
+  },
+  {
+   "day": "2026-12-15",
+   "visitors": 171,
+   "views": 431
+  },
+  {
+   "day": "2026-12-16",
+   "visitors": 168,
+   "views": 305
+  },
+  {
+   "day": "2026-12-17",
+   "visitors": 158,
+   "views": 596
+  },
+  {
+   "day": "2026-12-18",
+   "visitors": 166,
+   "views": 185
+  },
+  {
+   "day": "2026-12-19",
+   "visitors": 123,
+   "views": 218
+  }
+ ],
+ "visitors_recent": [
+  {
+   "day": "2026-11-19",
+   "v": 102,
+   "pv": 224
+  },
+  {
+   "day": "2026-11-20",
+   "v": 121,
+   "pv": 162
+  },
+  {
+   "day": "2026-11-21",
+   "v": 112,
+   "pv": 142
+  },
+  {
+   "day": "2026-11-22",
+   "v": 99,
+   "pv": 112
+  },
+  {
+   "day": "2026-11-23",
+   "v": 109,
+   "pv": 179
+  },
+  {
+   "day": "2026-11-24",
+   "v": 90,
+   "pv": 100
+  },
+  {
+   "day": "2026-11-25",
+   "v": 81,
+   "pv": 101
+  },
+  {
+   "day": "2026-11-26",
+   "v": 102,
+   "pv": 160
+  },
+  {
+   "day": "2026-11-27",
+   "v": 101,
+   "pv": 173
+  },
+  {
+   "day": "2026-11-28",
+   "v": 321,
+   "pv": 357
+  },
+  {
+   "day": "2026-11-29",
+   "v": 149,
+   "pv": 203
+  },
+  {
+   "day": "2026-11-30",
+   "v": 87,
+   "pv": 93
+  },
+  {
+   "day": "2026-12-01",
+   "v": 80,
+   "pv": 91
+  },
+  {
+   "day": "2026-12-02",
+   "v": 97,
+   "pv": 130
+  },
+  {
+   "day": "2026-12-03",
+   "v": 88,
+   "pv": 94
+  },
+  {
+   "day": "2026-12-04",
+   "v": 93,
+   "pv": 165
+  },
+  {
+   "day": "2026-12-05",
+   "v": 92,
+   "pv": 108
+  },
+  {
+   "day": "2026-12-06",
+   "v": 77,
+   "pv": 83
+  },
+  {
+   "day": "2026-12-07",
+   "v": 67,
+   "pv": 72
+  },
+  {
+   "day": "2026-12-08",
+   "v": 68,
+   "pv": 85
+  },
+  {
+   "day": "2026-12-09",
+   "v": 74,
+   "pv": 123
+  },
+  {
+   "day": "2026-12-10",
+   "v": 74,
+   "pv": 81
+  },
+  {
+   "day": "2026-12-11",
+   "v": 93,
+   "pv": 127
+  },
+  {
+   "day": "2026-12-12",
+   "v": 85,
+   "pv": 110
+  },
+  {
+   "day": "2026-12-13",
+   "v": 61,
+   "pv": 106
+  },
+  {
+   "day": "2026-12-14",
+   "v": 100,
+   "pv": 123
+  },
+  {
+   "day": "2026-12-15",
+   "v": 171,
+   "pv": 431
+  },
+  {
+   "day": "2026-12-16",
+   "v": 168,
+   "pv": 305
+  },
+  {
+   "day": "2026-12-17",
+   "v": 158,
+   "pv": 596
+  },
+  {
+   "day": "2026-12-18",
+   "v": 166,
+   "pv": 185
+  },
+  {
+   "day": "2026-12-19",
+   "v": 123,
+   "pv": 218
+  },
+  {
+   "day": "2026-12-20",
+   "v": 95,
+   "pv": 281
+  }
+ ],
+ "ref": [
+  {
+   "ref": "(direkt)",
+   "n": 3250
+  },
+  {
+   "ref": "m.facebook.com",
+   "n": 125
+  },
+  {
+   "ref": "facebook.com",
+   "n": 110
+  },
+  {
+   "ref": "google.com",
+   "n": 6
+  },
+  {
+   "ref": "l.facebook.com",
+   "n": 4
+  },
+  {
+   "ref": "sumome.com",
+   "n": 1
+  },
+  {
+   "ref": "screenshots.wiki",
+   "n": 1
+  },
+  {
+   "ref": "lm.facebook.com",
+   "n": 1
+  },
+  {
+   "ref": "linksdirectory.net",
+   "n": 1
+  },
+  {
+   "ref": "dataslug.com",
+   "n": 1
+  },
+  {
+   "ref": "ch.search.yahoo.com",
+   "n": 1
+  },
+  {
+   "ref": "bing.com",
+   "n": 1
+  },
+  {
+   "ref": "atoddsllclimzd.blogspot.com",
+   "n": 1
+  },
+  {
+   "ref": "104.21.41.123",
+   "n": 1
+  }
+ ],
+ "country": [
+  {
+   "c": "US",
+   "n": 1419
+  },
+  {
+   "c": "SG",
+   "n": 293
+  },
+  {
+   "c": "BR",
+   "n": 269
+  },
+  {
+   "c": "DE",
+   "n": 227
+  },
+  {
+   "c": "HK",
+   "n": 163
+  },
+  {
+   "c": "KR",
+   "n": 118
+  },
+  {
+   "c": "CN",
+   "n": 108
+  },
+  {
+   "c": "JP",
+   "n": 99
+  },
+  {
+   "c": "NL",
+   "n": 92
+  },
+  {
+   "c": "AR",
+   "n": 55
+  }
+ ],
+ "device": [
+  {
+   "d": "mobile",
+   "n": 2084
+  },
+  {
+   "d": "desktop",
+   "n": 1418
+  },
+  {
+   "d": "tablet",
+   "n": 2
+  }
+ ],
+ "entry": [
+  {
+   "e": "/",
+   "n": 1006
+  },
+  {
+   "e": "/impressum",
+   "n": 22
+  },
+  {
+   "e": "/vergleich",
+   "n": 18
+  },
+  {
+   "e": "/quellen",
+   "n": 18
+  },
+  {
+   "e": "/politik",
+   "n": 18
+  },
+  {
+   "e": "/suche",
+   "n": 13
+  },
+  {
+   "e": "/kultur",
+   "n": 13
+  },
+  {
+   "e": "/wirtschaft",
+   "n": 12
+  },
+  {
+   "e": "/de",
+   "n": 11
+  },
+  {
+   "e": "/wissen",
+   "n": 10
+  },
+  {
+   "e": "/welt",
+   "n": 10
+  },
+  {
+   "e": "/sport",
+   "n": 10
+  },
+  {
+   "e": "/regional",
+   "n": 10
+  },
+  {
+   "e": "/ausgabe",
+   "n": 10
+  },
+  {
+   "e": "/at",
+   "n": 9
+  }
+ ],
+ "views_per_visitor": [
+  {
+   "views": 1,
+   "n": 3178
+  },
+  {
+   "views": 2,
+   "n": 233
+  },
+  {
+   "views": 3,
+   "n": 17
+  },
+  {
+   "views": 4,
+   "n": 11
+  },
+  {
+   "views": 5,
+   "n": 3
+  },
+  {
+   "views": 6,
+   "n": 3
+  },
+  {
+   "views": 7,
+   "n": 2
+  },
+  {
+   "views": 8,
+   "n": 1
+  },
+  {
+   "views": 9,
+   "n": 1
+  },
+  {
+   "views": 10,
+   "n": 5
+  },
+  {
+   "views": 11,
+   "n": 8
+  },
+  {
+   "views": 12,
+   "n": 3
+  }
+ ],
+ "pages_30d": [
+  {
+   "p": "/story/*",
+   "n": 8673
+  },
+  {
+   "p": "/",
+   "n": 2817
+  },
+  {
+   "p": "/impressum",
+   "n": 279
+  },
+  {
+   "p": "/suche",
+   "n": 239
+  },
+  {
+   "p": "/politik",
+   "n": 206
+  },
+  {
+   "p": "/vergleich",
+   "n": 162
+  },
+  {
+   "p": "/at",
+   "n": 161
+  },
+  {
+   "p": "/de",
+   "n": 158
+  },
+  {
+   "p": "/ch",
+   "n": 150
+  },
+  {
+   "p": "/sport",
+   "n": 124
+  },
+  {
+   "p": "/quellen",
+   "n": 119
+  },
+  {
+   "p": "/wirtschaft",
+   "n": 110
+  },
+  {
+   "p": "/kultur",
+   "n": 97
+  },
+  {
+   "p": "/welt",
+   "n": 94
+  },
+  {
+   "p": "/regional",
+   "n": 87
+  }
+ ],
+ "reactions": [
+  {
+   "m": "2026-10",
+   "n": 3
+  }
+ ],
+ "newsletter_like": [
+  {
+   "n": 8218,
+   "first": "2026-10-19"
+  }
+ ],
+ "fb_page": {
+  "name": "Derbericht",
+  "followers_count": 6854,
+  "fan_count": 6854,
+  "id": "417030248736562"
+ },
+ "ig_user": {
+  "id": "17841407051949418",
+  "followers_count": 26,
+  "media_count": 427,
+  "username": "derbericht"
+ },
+ "fb_page_insights": {
+  "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ANz7FKVlX3V3nnyt1FHx4Nx\"}}"
+ },
+ "fb_posts": [
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6YITvzz2-gaXmk81yDtCMh\"}}"
+   },
+   "kind": "story",
+   "title": "Menschenrechte: Bericht: Iranische Sängerin nach Urteil ausgepeitscht"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aqw0rSBG7iO_DshaNZXok40\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbPqmKxxEazib6UyR5HdBEp\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AqGSR3KcT32J15Sx4d2DPmZ\"}}"
+   },
+   "kind": "story",
+   "title": "Tumulte beim Endspiel: Cas-Urteil: Senegal nach Skandal-Finale doch Af"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Az-0nJLbYJ7igRJ3IdBsMbY\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_ST6SlvT23zXoXoEnZh8Ja\"}}"
+   },
+   "kind": "story",
+   "title": "Britische Royals: Bericht: Einbruch bei William und Kate"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A7lBGDU41ybOeSFyVoWnf7m\"}}"
+   },
+   "kind": "story",
+   "title": "TAS hat entschieden – Nach Final-Eklat: Senegal erhält Afrika-Cup-Tite"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ATEIchPIxxl-veGqrvF7rgV\"}}"
+   },
+   "kind": "story",
+   "title": "Luftverkehr: Ryanair-Chef rechnet mit BER ab: Flughafen mit leeren Hal"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ArjSXdBc-b6sbtBJQ47Do68\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AnHuHs0L1su7wrlc6dqm3v6\"}}"
+   },
+   "kind": "story",
+   "title": "Mittelstandspreis: Warum Heino vor dem Kanzler singt"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AD1FcqIZDqYMFRQdmYFV97b\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_hMkaMe2AOW_4SNJbcRMlT\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6N-opAOqwf2ETxdnOSln_-\"}}"
+   },
+   "kind": "story",
+   "title": "Illegale Preisabsprachen: EU verhängt Millionenstrafen gegen Duftstoff"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AD-duPLeOHvahC4_8D6CweP\"}}"
+   },
+   "kind": "story",
+   "title": "Bundespolitik: Linke blockieren Veranstaltung des Bundestags mit Ex-Mo"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AWihA2wqRbWyXO-8TSo3Tp1\"}}"
+   },
+   "kind": "story",
+   "title": "Reformpläne: Unionspolitiker schlagen Kompromiss im Rentenstreit vor"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ARsl5e61ykQaYifJ2wC-2E-\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AAIiEYAAi7rOU8DhgGcDrTH\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AEVOeNxWbdAz3lhcl1zWMpq\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AXPxqwAylmxHPwB_wOr4QjQ\"}}"
+   },
+   "kind": "story",
+   "title": "Verpasste Dopingtests: Nationalspielerin Freigang gesperrt"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A07zBU3WEWbz7n-AOHEGZWP\"}}"
+   },
+   "kind": "story",
+   "title": "LIVE! Podest für Strelow? Starker Auftakt der deutschen Biathleten in "
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AhOM1sv2XAJq3eHgQ90myDC\"}}"
+   },
+   "kind": "story",
+   "title": "US-Militärpräsenz in Europa: Medien: Entscheidung über US-Truppenabzug"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AOF5lQVeAydP3HyFrarwbKr\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AJxGJ9lh5Hz8XW4NUpmSiQx\"}}"
+   },
+   "kind": "story",
+   "title": "Softwarekonzern: SAP: Haben «verdächtige Aktivitäten identifiziert»"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ami2VwNOqAdAMIyCvE6O2PL\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_JFxzDngLh27o07wSAMOpp\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A5C8woYdnrzrbtaxvlFS-3k\"}}"
+   },
+   "kind": "story",
+   "title": "Regierungsbildung in Israel: Eisenkot: Koalitionsgespräche mit Likud k"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"An5Iq6EQEp6xmdtEvEMTOJ_\"}}"
+   },
+   "kind": "story",
+   "title": "Bericht: Ukraine strebt Waffenruhe im Schwarzen Meer an"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ABH0dDEbVo9J-SysaLYRut9\"}}"
+   },
+   "kind": "story",
+   "title": "WM-Qualifikation: Basketballer lösen WM-Ticket nach Sieg in Lettland"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AqEwjl4BcU_tBpC2wYc6rE_\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AD7_xE8ggEu5n4NEnABQWfa\"}}"
+   },
+   "kind": "story",
+   "title": "Fußball-Bundesliga: Gladbach verspielt Sieg - Füllkrug rettet Bremen"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AL2QbPd7qjhT5bnFNDN2vwo\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AMSdv3imdoRwIiiaHT5zgEL\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AowqZiHQhJVv10EWsLUWwm3\"}}"
+   },
+   "kind": "story",
+   "title": "2. Fußball-Bundesliga: Ekstase in Dresden: Dynamos Last-Minute-Sieg ge"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ASyHVzrRoBsDf3dOcNEYjjn\"}}"
+   },
+   "kind": "story",
+   "title": "Herren-Super-G in Copper Mountain abgesagt"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbOHAJI_sQ3_Z-LosechU0T\"}}"
+   },
+   "kind": "story",
+   "title": "Südamerika: Argentinien scheitert vor Seegerichtshof im Streit um Falk"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AvjAMeyqfy27iNQ1Em9C3nr\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3Ojw4NxWBxhbgHv8dOREr5\"}}"
+   },
+   "kind": "story",
+   "title": "2. Fußball-Bundesliga: Sieg in Osnabrück: Wagner und 96 klettern weite"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AB_NCj8B-CdJUXkulNod2V8\"}}"
+   },
+   "kind": "woche",
+   "title": "woche"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3mAbi74JJfFmt0CYq736ug\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ap6eXcD87a6wi_PhDp-t_Sv\"}}"
+   },
+   "kind": "story",
+   "title": "Fußball-Bundesliga: Zwei Elfer und Last-Minute-Tor: Freiburg remis geg"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A1suqn3ZYJWJ2wruShwBIYw\"}}"
+   },
+   "kind": "story",
+   "title": "Schuster Wiedergewählt: Zentralrat setzt auf bewährte Führung"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AdJ8ilst0SiIzC6IJRDSXpp\"}}"
+   },
+   "kind": "story",
+   "title": "Weltmeister und Teamplayer: Formel-1-Star Antonelli gewinnt in Katar"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ApfqqA9896VmOunabfzjLGA\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A5yngPQDK4lbty3JJdtmHPO\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ai-B5MZzMPJ89KbjKUVA26G\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ap9zZnoXpB10R93bko1Lciq\"}}"
+   },
+   "kind": "story",
+   "title": "Koalition einigt sich auf EEG-Reform – Einspeisevergütung für kleinere"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AOn-2g6XrXxM9LT7BspbxsZ\"}}"
+   },
+   "kind": "story",
+   "title": "Chip-Kontroverse: Vor Anhörungen: Nvidia verspricht bessere Exportkont"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ADiogabtw04Gi-CwhtyvoYG\"}}"
+   },
+   "kind": "story",
+   "title": "14 Gidsel-Treffer: Füchse mit Heimsieg gegen Hannover"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AStxPM3IOZBno5UUHhmpqJc\"}}"
+   },
+   "kind": "story",
+   "title": "Mercedes-Benz will alle Werke in Deutschland erhalten"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVQbET-eIOqjeo1TzUYmKyO\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AcDt8WNVlmYjS7jYKeqmCbx\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfH3qUhGHzpz5PlifzwIucR\"}}"
+   },
+   "kind": "story",
+   "title": "Milliarden für Sanierung: Bahn wird auf sanierter Strecke Hamburg-Berl"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AObmqs5QpVEC6q3huFEiCip\"}}"
+   },
+   "kind": "story",
+   "title": "Social Media: Zahlreiche Störungen bei Instagram und Whatsapp gemeldet"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aa5jQIvmCXBwVBrhez5JC1B\"}}"
+   },
+   "kind": "story",
+   "title": "Jensen Huang: Nvidia-Chef räumt laut Insidern weitere Affären ein – Tr"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AX1KewaSW-dabFQ2op62Dwe\"}}"
+   },
+   "kind": "story",
+   "title": "Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aa9QSOO-x1SesvvSPVPcm8t\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ay8oKCPqExpeseaI1xJNIaW\"}}"
+   },
+   "kind": "story",
+   "title": "Gouverneur: Brücke zur Krim angegriffen"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ASWCIPJ9PjD5XoADbv2iyZL\"}}"
+   },
+   "kind": "story",
+   "title": "Vor Rekordkulisse: Müller und Whitecaps erstmals MLS-Champion"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AF6bLKGATa_tJHgCxjxpLSI\"}}"
+   },
+   "kind": "story",
+   "title": "Fahrt bis Hauptbahnhof: Autofahrer bleibt in Stadtbahntunnel stecken"
+  },
+  {
+   "error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AE4jZ9Nz9D8odYhRC7lXIaA\"}}"
+   },
+   "kind": "story",
+   "title": "Bahn: Bilger will Ticketschranken an deutschen Bahnhöfen testen"
+  }
+ ],
+ "ig_posts": [
+  {
+   "id": "18125998928615329",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-23T20:35:28+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AW5HGvKZCSZv3DGtaBEdp7d\"}}"
+   },
+   "kind": "story",
+   "title": "Menschenrechte: Bericht: Iranische Sängerin nach Urteil ausgepeitscht"
+  },
+  {
+   "id": "18152293819560438",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-24T06:41:55+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZE6EB9Ylod6btorYgoNDq5\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "id": "18001305156043835",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-24T11:35:20+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2f81PNGBCZ7fAHnzkKjaDD\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "id": "18085262474360035",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-24T16:09:57+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AATpFQD4TABdUId31_5z9fc\"}}"
+   },
+   "kind": "story",
+   "title": "Tumulte beim Endspiel: Cas-Urteil: Senegal nach Skandal-Finale doch Af"
+  },
+  {
+   "id": "17960472831279413",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-24T16:35:17+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHW0nfIsorEQ0281xrmNaVD\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "id": "18110121959324272",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-24T18:10:42+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUdSwygjQecLWs8sjujZtcy\"}}"
+   },
+   "kind": "story",
+   "title": "Britische Royals: Bericht: Einbruch bei William und Kate"
+  },
+  {
+   "id": "18207484717380922",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-24T19:35:23+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFuNPNE8gSIVDPJKDpPjCcx\"}}"
+   },
+   "kind": "story",
+   "title": "TAS hat entschieden – Nach Final-Eklat: Senegal erhält Afrika-Cup-Tite"
+  },
+  {
+   "id": "18108447341001898",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-24T20:35:41+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATklQWxCF9bXU2msSwv3rlk\"}}"
+   },
+   "kind": "story",
+   "title": "Luftverkehr: Ryanair-Chef rechnet mit BER ab: Flughafen mit leeren Hal"
+  },
+  {
+   "id": "18126285226936365",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-25T06:42:52+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWPt5DTKx8F5yI-Y-Sv1-6U\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "id": "17914443378563375",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-25T08:11:53+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AROI2sRxCZJJjPB_sWP2wvy\"}}"
+   },
+   "kind": "story",
+   "title": "Mittelstandspreis: Warum Heino vor dem Kanzler singt"
+  },
+  {
+   "id": "17880649452572842",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-25T11:35:46+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AeEeYfkxC5eCOwkwMGzyTbu\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "id": "18185712448384360",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-25T16:35:04+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AdHQNOw-loKrNlVWqqRz-qy\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "id": "18458046562134827",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-25T18:10:29+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AuYStp0VHnt38GFYnLUPXe8\"}}"
+   },
+   "kind": "story",
+   "title": "Illegale Preisabsprachen: EU verhängt Millionenstrafen gegen Duftstoff"
+  },
+  {
+   "id": "18184042579437636",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-25T19:35:03+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABxTYYR12StE71o5dT-RHF2\"}}"
+   },
+   "kind": "story",
+   "title": "Bundespolitik: Linke blockieren Veranstaltung des Bundestags mit Ex-Mo"
+  },
+  {
+   "id": "17961510417270179",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-25T20:35:33+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Apflkv5LzgL2AONgXQXtZbq\"}}"
+   },
+   "kind": "story",
+   "title": "Reformpläne: Unionspolitiker schlagen Kompromiss im Rentenstreit vor"
+  },
+  {
+   "id": "18002087556102538",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-26T06:42:28+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATokMxRTsRMNo6iUQS38dQ6\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "id": "18163817788507906",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-26T11:35:27+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_qDYL0L8MBcOSgrpgAO7KX\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "id": "18136288891773539",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-26T16:35:40+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AlE7bF4O_mdZy7lPCuSLGJv\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "id": "18118661615044631",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-26T18:10:12+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Av8Dlfe9jJs4FyO9PfG2TFX\"}}"
+   },
+   "kind": "story",
+   "title": "Verpasste Dopingtests: Nationalspielerin Freigang gesperrt"
+  },
+  {
+   "id": "18028836401946113",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-26T19:35:28+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWqZJPo0t5-6ksY5KxFQ0SS\"}}"
+   },
+   "kind": "story",
+   "title": "LIVE! Podest für Strelow? Starker Auftakt der deutschen Biathleten in "
+  },
+  {
+   "id": "17970150432224215",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-26T20:35:05+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APqQmHYabeGch2Bc1sIINZ9\"}}"
+   },
+   "kind": "story",
+   "title": "US-Militärpräsenz in Europa: Medien: Entscheidung über US-Truppenabzug"
+  },
+  {
+   "id": "18097974242680084",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-27T06:42:31+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALK0Y8SmDJbUQu5KNkyFQ_Q\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "id": "18106808867565983",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-27T08:11:37+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFsLUVHfLUcWe9iDsJBceWt\"}}"
+   },
+   "kind": "story",
+   "title": "Softwarekonzern: SAP: Haben «verdächtige Aktivitäten identifiziert»"
+  },
+  {
+   "id": "18117985508161431",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-27T11:35:32+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgDXqjiGoMBlXh28Wbrm-WK\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "id": "18062807159556184",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-27T16:35:41+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATUMGK7lJfMszKwr16j77KQ\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "id": "17938908909410295",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-27T18:10:03+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZ3zRkE-vN63-6ODB1ILmys\"}}"
+   },
+   "kind": "story",
+   "title": "Regierungsbildung in Israel: Eisenkot: Koalitionsgespräche mit Likud k"
+  },
+  {
+   "id": "18103662971670334",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-27T19:35:25+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALKOFXmBmQF5NXoEZW3jf2V\"}}"
+   },
+   "kind": "story",
+   "title": "Bericht: Ukraine strebt Waffenruhe im Schwarzen Meer an"
+  },
+  {
+   "id": "18131094560297710",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-27T20:35:25+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJxcBEf_r6DCBH9divs41zZ\"}}"
+   },
+   "kind": "story",
+   "title": "WM-Qualifikation: Basketballer lösen WM-Ticket nach Sieg in Lettland"
+  },
+  {
+   "id": "18155216203549698",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-28T06:40:13+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A54DalG4mxFlNB7DGdKyuiO\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "id": "17919488127494706",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-28T08:10:43+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASGvQHIb2aoYatLtGfcsNgu\"}}"
+   },
+   "kind": "story",
+   "title": "Fußball-Bundesliga: Gladbach verspielt Sieg - Füllkrug rettet Bremen"
+  },
+  {
+   "id": "17921030106467668",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-28T11:34:43+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkEOcO-YkLKPHIkBEMmrdb9\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "id": "18128949991809951",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-28T16:35:02+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ACpvbMjXwbogc9AjJf2H15c\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "id": "17994096306064655",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-28T18:09:13+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ANgu24THMg8YFwWBGkcdtXX\"}}"
+   },
+   "kind": "story",
+   "title": "2. Fußball-Bundesliga: Ekstase in Dresden: Dynamos Last-Minute-Sieg ge"
+  },
+  {
+   "id": "18080249753583799",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-28T19:35:13+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJcylii-8unqH3U7FLiy00Q\"}}"
+   },
+   "kind": "story",
+   "title": "Herren-Super-G in Copper Mountain abgesagt"
+  },
+  {
+   "id": "17929316832437450",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-28T20:35:03+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGKfyxQDoFfxrjHsBbJ8TFf\"}}"
+   },
+   "kind": "story",
+   "title": "Südamerika: Argentinien scheitert vor Seegerichtshof im Streit um Falk"
+  },
+  {
+   "id": "18017938766977011",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-29T06:41:52+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9X6oW7aKjp8G1JmfP1CYzV\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "id": "18104136407077010",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-29T08:10:37+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxiBG_gXKy1Oxbqa5yG4lzg\"}}"
+   },
+   "kind": "story",
+   "title": "2. Fußball-Bundesliga: Sieg in Osnabrück: Wagner und 96 klettern weite"
+  },
+  {
+   "id": "18181943287384369",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-29T10:08:27+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFzIrHORR01fj6TyctvNuza\"}}"
+   },
+   "kind": "woche",
+   "title": "woche"
+  },
+  {
+   "id": "18140575189648228",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-29T16:34:59+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGhc9aWjCS9W-Ili3R6nPWy\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "id": "18120738905283576",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-29T18:34:44+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A425VyhjG8G1QEQClreUlHn\"}}"
+   },
+   "kind": "story",
+   "title": "Fußball-Bundesliga: Zwei Elfer und Last-Minute-Tor: Freiburg remis geg"
+  },
+  {
+   "id": "18168306157491909",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-29T19:35:23+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Au5SoZp8GPATuSyPG3DPS8u\"}}"
+   },
+   "kind": "story",
+   "title": "Schuster Wiedergewählt: Zentralrat setzt auf bewährte Führung"
+  },
+  {
+   "id": "18192750727412722",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-29T20:35:39+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmHml57qU895FRp_6uIefN7\"}}"
+   },
+   "kind": "story",
+   "title": "Weltmeister und Teamplayer: Formel-1-Star Antonelli gewinnt in Katar"
+  },
+  {
+   "id": "18361977283223010",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-30T06:53:19+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ae7Z9FQkho6FrMklGAIc_Cn\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "id": "17907190698672486",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-30T11:36:02+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABNWGeV5LgKIDhioEBKQ83c\"}}"
+   },
+   "kind": "nurhier",
+   "title": "nurhier"
+  },
+  {
+   "id": "18109520471342786",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-30T16:35:55+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AisWz_aTU6XpyLbH-59CuQy\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "id": "18342667789285698",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-30T19:07:41+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9MJlYutGvaJM-losWmzZn7\"}}"
+   },
+   "kind": "story",
+   "title": "Koalition einigt sich auf EEG-Reform – Einspeisevergütung für kleinere"
+  },
+  {
+   "id": "18475175713142772",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-30T19:34:52+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A141T3sZSEFaNJjL50maZef\"}}"
+   },
+   "kind": "story",
+   "title": "Chip-Kontroverse: Vor Anhörungen: Nvidia verspricht bessere Exportkont"
+  },
+  {
+   "id": "17915239923578170",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-11-30T20:35:55+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFysxGSTvywDxmLXfU3q4jC\"}}"
+   },
+   "kind": "story",
+   "title": "14 Gidsel-Treffer: Füchse mit Heimsieg gegen Hannover"
+  },
+  {
+   "id": "17943763734406386",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-12-05T21:13:39+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ad3Sc-wX9ejpENRxB4N5BPR\"}}"
+   },
+   "kind": "story",
+   "title": "Mercedes-Benz will alle Werke in Deutschland erhalten"
+  },
+  {
+   "id": "18356014942270863",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-12-09T17:40:37+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXdL8-3cFJkTsvyf2uvr-3N\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "id": "18137506000679238",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-12-10T07:23:05+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVe3eew7YIL6jrL2KU-vc7p\"}}"
+   },
+   "kind": "briefing",
+   "title": "briefing"
+  },
+  {
+   "id": "17994929766115319",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-12-12T10:43:44+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APeuckC7Bt5qURzHL6uE1Tf\"}}"
+   },
+   "kind": "story",
+   "title": "Milliarden für Sanierung: Bahn wird auf sanierter Strecke Hamburg-Berl"
+  },
+  {
+   "id": "17971156905223852",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-12-14T08:30:27+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMKAMf56VctJSId1XyXx806\"}}"
+   },
+   "kind": "story",
+   "title": "Social Media: Zahlreiche Störungen bei Instagram und Whatsapp gemeldet"
+  },
+  {
+   "id": "18486469102117563",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-12-16T15:07:13+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgrJPP_m9HIOdIBXxOPl6C5\"}}"
+   },
+   "kind": "story",
+   "title": "Jensen Huang: Nvidia-Chef räumt laut Insidern weitere Affären ein – Tr"
+  },
+  {
+   "id": "18456945445134155",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-12-17T10:47:54+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsHDTYmi9HeUs5Ti11jlnI2\"}}"
+   },
+   "kind": "story",
+   "title": "Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein"
+  },
+  {
+   "id": "18509276698109612",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-12-17T17:05:55+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AH19b1iC_MFofpZbpXg1Uhh\"}}"
+   },
+   "kind": "dach",
+   "title": "dach"
+  },
+  {
+   "id": "18179415049461109",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-12-18T10:21:27+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AstrbGLL82EKwOKXYAatmS_\"}}"
+   },
+   "kind": "story",
+   "title": "Gouverneur: Brücke zur Krim angegriffen"
+  },
+  {
+   "id": "18423118573083885",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-12-19T19:14:26+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ap74JMIOzfv9KLNSGsxxjqQ\"}}"
+   },
+   "kind": "story",
+   "title": "Fahrt bis Hauptbahnhof: Autofahrer bleibt in Stadtbahntunnel stecken"
+  },
+  {
+   "id": "18123196823321060",
+   "comments_count": 0,
+   "like_count": 0,
+   "timestamp": "2026-12-20T15:35:55+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6eoV042DUSHGCAr3Petp5X\"}}"
+   },
+   "kind": "story",
+   "title": "Bahn: Bilger will Ticketschranken an deutschen Bahnhöfen testen"
+  }
+ ]
+}
