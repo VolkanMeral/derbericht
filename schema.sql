@@ -34,6 +34,7 @@ CREATE INDEX IF NOT EXISTS idx_articles_cluster ON articles(cluster_id);
 CREATE INDEX IF NOT EXISTS idx_articles_published ON articles(published);
 CREATE INDEX IF NOT EXISTS idx_articles_feed ON articles(feed_id);
 CREATE INDEX IF NOT EXISTS idx_articles_fetched ON articles(fetched);
+CREATE INDEX IF NOT EXISTS idx_articles_teaser ON articles(fetched) WHERE teaser IS NOT NULL;
 
 CREATE TABLE IF NOT EXISTS clusters (
   id            TEXT PRIMARY KEY,

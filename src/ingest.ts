@@ -6,7 +6,7 @@ import { cutTeaser, hashId, tokens } from "./text.ts";
 import { assignClusters, type Clusterable } from "./cluster.ts";
 import { generateImages } from "./images.ts";
 import type { Env } from "./types.ts";
-import { ensureSchema } from "./data.ts";
+import { ensureSchema, invalidateStoryCache } from "./data.ts";
 import { allowedFeedsSql, commercialMode, enforceLicenses } from "./license.ts";
 import { rollup } from "./analytics.ts";
 
@@ -84,7 +84,8 @@ async function fetchFeed(env: Env, feed: FeedRow, optouts: Set<string>): Promise
 async function cluster(env: Env, newItems: number): Promise<void> {
   // Nothing new since the last run: the clusters cannot change (saves reading the whole 36-hour window).
   if (!newItems) return;
-  const since = Date.now() - 36 * 3600 * 1000;
+  // New articles are matched against the last 24 hours (36 h read ~1.4 M rows a day, the largest single cost).
+  const since = Date.now() - 24 * 3600 * 1000;
   // Stories that began more than 48 hours ago take no new articles: a new development becomes a new story.
   const { results } = await env.DB.prepare(
     `SELECT a.id, a.feed_id, a.tokens, a.published, a.cluster_id FROM articles a LEFT JOIN clusters c ON c.id = a.cluster_id
@@ -132,8 +133,8 @@ async function cleanup(env: Env): Promise<void> {
   if (env.IMAGES) for (const r of old.results) await env.IMAGES.delete(r.image_key);
   await env.DB.batch([
     // Legal rule: teaser disappears after 48 hours, only headline + link remain.
-    // Only the slice that crossed 48 h since the last runs (index on fetched) instead of the whole table.
-    env.DB.prepare("UPDATE articles SET teaser = NULL WHERE fetched BETWEEN ? AND ? AND teaser IS NOT NULL").bind(now - MAX_AGE_MS - 6 * 3600 * 1000, now - MAX_AGE_MS),
+    // Partial index idx_articles_teaser holds only rows that still have a teaser: only those are read.
+    env.DB.prepare("UPDATE articles SET teaser = NULL WHERE teaser IS NOT NULL AND fetched < ?").bind(now - MAX_AGE_MS),
     env.DB.prepare("DELETE FROM articles WHERE published < ?").bind(now - KEEP_MS),
     env.DB.prepare("DELETE FROM story_images WHERE key IN (SELECT image_key FROM clusters WHERE last_update < ? AND image_key IS NOT NULL)").bind(now - KEEP_MS),
     env.DB.prepare("DELETE FROM reaction_votes WHERE created < ?").bind(now - 2 * 24 * 3600 * 1000),
@@ -177,5 +178,6 @@ export async function runIngest(env: Env): Promise<{ feeds: number; items: numbe
   await cleanup(env);
   await enforceLicenses(env);
   await rollup(env);
+  invalidateStoryCache(env);
   return { feeds: feeds.length, items, errors, images };
 }

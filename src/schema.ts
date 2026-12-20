@@ -6,6 +6,7 @@ export const SCHEMA: string[] = [
   "CREATE INDEX IF NOT EXISTS idx_articles_published ON articles(published)",
   "CREATE INDEX IF NOT EXISTS idx_articles_feed ON articles(feed_id)",
   "CREATE INDEX IF NOT EXISTS idx_articles_fetched ON articles(fetched)",
+  "CREATE INDEX IF NOT EXISTS idx_articles_teaser ON articles(fetched) WHERE teaser IS NOT NULL",
   "CREATE TABLE IF NOT EXISTS clusters ( id TEXT PRIMARY KEY, lead_id TEXT NOT NULL, category TEXT NOT NULL, countries TEXT NOT NULL, source_count INTEGER NOT NULL DEFAULT 1, first_seen INTEGER NOT NULL, last_update INTEGER NOT NULL, image_key TEXT, image_status TEXT NOT NULL DEFAULT 'none' )",
   "CREATE INDEX IF NOT EXISTS idx_clusters_update ON clusters(last_update)",
   "CREATE INDEX IF NOT EXISTS idx_clusters_first ON clusters(first_seen)",

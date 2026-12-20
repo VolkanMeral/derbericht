@@ -58,7 +58,7 @@ export async function generateImages(env: Env): Promise<number> {
   const budget = Math.min(perRun, limit - used);
   if (budget <= 0) return 0;
 
-  const since = Date.now() - 24 * 3600 * 1000;
+  const since = Date.now() - 12 * 3600 * 1000;
   // New stories first (the social posts only use stories first seen in the last hours), then the biggest.
   const fresh = Date.now() - 6 * 3600 * 1000;
   const { results } = await env.DB.prepare(

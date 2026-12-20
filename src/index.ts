@@ -255,7 +255,7 @@ function pageCacheKey(req: Request): Request | null {
   if (req.method !== "GET" || typeof caches === "undefined") return null;
   const u = new URL(req.url);
   if (u.protocol !== "https:") return null;
-  if (/^\/(admin|reagieren|wechseln|werbung|media|suche)(\/|$)/.test(u.pathname)) return null;
+  if (/^\/(admin|reagieren|wechseln|werbung|media)(\/|$)/.test(u.pathname)) return null;
   const ed = /(?:^|;\s*)edition=(\w+)/.exec(req.headers.get("Cookie") ?? "")?.[1] ?? "";
   const c = String((req as unknown as { cf?: { country?: string } }).cf?.country ?? "");
   u.searchParams.set("_ed", ed || (["AT", "DE", "CH"].includes(c) ? c : "x"));
