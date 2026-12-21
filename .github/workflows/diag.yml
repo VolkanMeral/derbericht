@@ -43,7 +43,7 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
-          npx wrangler d1 insights derbericht --sort-by reads --limit 15 --timePeriod 1d --json > ins.json 2> ins.err || true
+          npx wrangler d1 insights derbericht --sort-by reads --limit 60 --timePeriod 1d --json > ins.json 2> ins.err || true
           python3 - <<'PY'
           import json
           try:
@@ -51,7 +51,8 @@ jobs:
           except Exception as e:
               print("::error::insights:", e, open("ins.err").read()[:500].replace("\n", " "))
               rows = []
-          for r in rows:
+          print(f"::notice::SUMME reads={sum(int(r.get('totalRowsRead') or 0) for r in rows)} (Top {len(rows)} Abfragen)")
+          for r in rows[:12]:
               q = " ".join(str(r.get("query", "")).split())[:300]
               print(f"::notice::reads={r.get('totalRowsRead')} n={r.get('numberOfTimesRun')} avg={r.get('avgRowsRead')} | {q}")
           PY
