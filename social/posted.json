@@ -3991,6 +3991,17 @@
    "time": "2026-12-23T11:12:09+00:00",
    "facebook": "417030248736562_1852351126896392",
    "instagram": "18113366486215497"
+  },
+  {
+   "id": "f6e4dc0ae57589d1",
+   "ids": [
+    "f6e4dc0ae57589d1"
+   ],
+   "kind": "story",
+   "title": "Studentenliste in Serbien nominiert Ex-Zentralbankchef Šoškić zum Regierungschef",
+   "time": "2026-12-23T18:03:43+00:00",
+   "facebook": "417030248736562_1852801550184683",
+   "instagram": "17974847168965918"
   }
  ],
  "slots": {
@@ -4017,7 +4028,8 @@
    "19:00"
   ],
   "2026-12-23": [
-   "11:00"
+   "11:00",
+   "19:00"
   ]
  }
 }
