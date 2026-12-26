@@ -193,3 +193,9 @@ CREATE TABLE IF NOT EXISTS pages (
   updated     INTEGER NOT NULL,
   updated_by  TEXT
 );
+
+-- Small key/value store; "schema" = version of this file, so new worker instances skip the CREATE statements
+CREATE TABLE IF NOT EXISTS meta (
+  k  TEXT PRIMARY KEY,
+  v  TEXT NOT NULL
+);

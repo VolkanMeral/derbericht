@@ -87,12 +87,19 @@ async function cluster(env: Env, newItems: number): Promise<void> {
   // New articles are matched against the last 24 hours (36 h read ~1.4 M rows a day, the largest single cost).
   const since = Date.now() - 24 * 3600 * 1000;
   // Stories that began more than 48 hours ago take no new articles: a new development becomes a new story.
-  const { results } = await env.DB.prepare(
-    `SELECT a.id, a.feed_id, a.tokens, a.published, a.cluster_id FROM articles a LEFT JOIN clusters c ON c.id = a.cluster_id
-     WHERE a.published > ? AND (a.cluster_id IS NULL OR c.first_seen IS NULL OR c.first_seen > ?)`,
-  ).bind(since, Date.now() - 48 * 3600 * 1000).all<{ id: string; feed_id: string; tokens: string; published: number; cluster_id: string | null }>();
+  // Two index range reads instead of a JOIN that looked up the cluster of every article (≈ half the rows).
+  // A cluster's last_update is its newest article, so every cluster of an article in the window is in "closed".
+  const [{ results }, closedRows] = await Promise.all([
+    env.DB.prepare("SELECT id, feed_id, tokens, published, cluster_id FROM articles WHERE published > ?")
+      .bind(since).all<{ id: string; feed_id: string; tokens: string; published: number; cluster_id: string | null }>(),
+    env.DB.prepare("SELECT id FROM clusters WHERE last_update > ? AND first_seen <= ?")
+      .bind(since, Date.now() - 48 * 3600 * 1000).all<{ id: string }>(),
+  ]);
+  const closed = new Set(closedRows.results.map((r) => r.id));
 
-  const rows: Clusterable[] = results.map((r) => ({ ...r, tokens: r.tokens ? r.tokens.split(" ") : [] }));
+  const rows: Clusterable[] = results
+    .filter((r) => !r.cluster_id || !closed.has(r.cluster_id))
+    .map((r) => ({ ...r, tokens: r.tokens ? r.tokens.split(" ") : [] }));
   const fresh = rows.filter((r) => !r.cluster_id);
   if (!fresh.length) return;
   const assigned = assignClusters(fresh, rows);
