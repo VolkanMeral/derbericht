@@ -4035,6 +4035,17 @@
    "time": "2026-12-26T16:46:40+00:00",
    "facebook": "417030248736562_1856391743158997",
    "instagram": "17921824092577023"
+  },
+  {
+   "id": "45f6fe9f0a3c140f",
+   "ids": [
+    "45f6fe9f0a3c140f"
+   ],
+   "kind": "story",
+   "title": "Konflikt im Libanon: Nach kurzer Pause: Hisbollah im Libanon protestiert weiter",
+   "time": "2026-12-26T20:39:16+00:00",
+   "facebook": "417030248736562_1856587356472769",
+   "instagram": "17906314365680303"
   }
  ],
  "slots": {
@@ -4062,7 +4073,8 @@
   ],
   "2026-12-26": [
    "11:00",
-   "17:30"
+   "17:30",
+   "20:30"
   ]
  }
 }
