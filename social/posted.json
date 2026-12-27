@@ -4066,6 +4066,17 @@
    "time": "2026-12-27T17:19:12+00:00",
    "facebook": "417030248736562_1857610236370481",
    "instagram": "18120818513025332"
+  },
+  {
+   "id": "5bb7dd43e546292b",
+   "ids": [
+    "5bb7dd43e546292b"
+   ],
+   "kind": "story",
+   "title": "Wohnungsunternehmen: Vonovia-Chef – Gespräche mit der Linken derzeit nicht sinnvoll",
+   "time": "2026-12-27T21:32:17+00:00",
+   "facebook": "417030248736562_1857808183017353",
+   "instagram": "17973678174248666"
   }
  ],
  "slots": {
@@ -4094,7 +4105,8 @@
   ],
   "2026-12-27": [
    "11:00",
-   "17:30"
+   "17:30",
+   "21:30"
   ]
  }
 }
