@@ -149,13 +149,32 @@ export async function getBreaking(env: Env, country?: Country): Promise<{ id: st
 }
 
 let schemaReady = false;
-/** Creates missing tables once per worker instance, so no manual database setup is needed. */
+
+/** Short fingerprint of the schema: changes whenever a table, index or migration is added. */
+function schemaVersion(): string {
+  let h = 5381;
+  for (const ch of [...SCHEMA, ...MIGRATIONS].join("\n")) h = ((h * 33) ^ ch.charCodeAt(0)) >>> 0;
+  return h.toString(36);
+}
+
+/**
+ * Creates missing tables once per worker instance, so no manual database setup is needed.
+ * A new instance first reads one row with the stored schema version; only when it differs are the
+ * ~30 CREATE … IF NOT EXISTS statements run (D1 insights: ~600 instance starts a day, each running
+ * them all, was one of the largest read costs).
+ */
 export async function ensureSchema(env: Env): Promise<void> {
   if (schemaReady) return;
+  const version = schemaVersion();
+  try {
+    const row = await env.DB.prepare("SELECT v FROM meta WHERE k = 'schema'").first<{ v: string }>();
+    if (row?.v === version) { schemaReady = true; return; }
+  } catch { /* meta table missing: first run with this code */ }
   await env.DB.batch(SCHEMA.map((s) => env.DB.prepare(s)));
   for (const m of MIGRATIONS) {
     try { await env.DB.prepare(m).run(); } catch { /* column exists already */ }
   }
+  await env.DB.prepare("INSERT INTO meta (k, v) VALUES ('schema', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(version).run();
   schemaReady = true;
 }
 
